@@ -30,7 +30,7 @@
     "multer": "^2.0.2",
     "natural": "^8.1.0",
     "neo4j-driver": "^5.28.1",
-    "next": "^15.3.2",
+    "next": "^14.2.18",
     "node-fetch": "^3.3.2",
     "pdf-parse": "^1.1.1",
     "radix-ui": "^1.4.2",

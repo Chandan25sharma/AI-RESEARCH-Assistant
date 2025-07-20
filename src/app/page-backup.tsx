@@ -136,12 +136,17 @@ export default function Dashboard() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <span>Paper Ingestion</span>
-                    <Badge variant={stats.papers > 0 ? "default" : "secondary"}>
-                      {stats.papers > 0 ? "Active" : "Ready"}
-                    </Badge>
-                  </div>
+                 <div className="flex items-center justify-between">
+  <span>Paper Ingestion</span>
+  {Badge ? (
+    <Badge variant={stats.papers > 0 ? "default" : "secondary"}>
+      {stats.papers > 0 ? "Active" : "Ready"}
+    </Badge>
+  ) : (
+    <div className="text-red-500 text-xs">❗ Badge Missing</div>
+  )}
+</div>
+
                   <div className="flex items-center justify-between">
                     <span>Knowledge Extraction</span>
                     <Badge variant={stats.entities > 0 ? "default" : "secondary"}>
